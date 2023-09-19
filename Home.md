@@ -2,7 +2,7 @@ Welcome to the Chinese-Video-Recommend wiki!
 
 1. 阅读理解
 > 1.1 结构
-> 
+>    * [一张图搞定阅读理解结构的作用](https://www.bilibili.com/video/BV1g84y1y75e/?spm_id_from=333.337.search-card.all.click&vd_source=4427e3cd3373414e9f5f95385d2700f1)
 > 1.2 内容
 > 
 > 1.3 中心思想
