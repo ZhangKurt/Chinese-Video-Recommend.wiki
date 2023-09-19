@@ -26,4 +26,5 @@ Welcome to the Chinese-Video-Recommend wiki!
 ***
 4. 文学素养
 > 4.1 朗读
+>    * [朗读课文的好处，你可能不知道的事](https://www.bilibili.com/video/BV1de4y1w7yx/?spm_id_from=333.788.recommend_more_video.6&vd_source=4427e3cd3373414e9f5f95385d2700f1)
 >    * [如何朗读不肉麻？语文底层能力培养之“朗读”](https://www.bilibili.com/video/BV1he4y1k7WM/?spm_id_from=333.999.0.0&vd_source=4427e3cd3373414e9f5f95385d2700f1)
