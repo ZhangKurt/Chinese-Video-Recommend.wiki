@@ -16,7 +16,8 @@ Welcome to the Chinese-Video-Recommend wiki!
 > 
 >    * [小学语文公式阅读法-09段落结构分析](https://www.bilibili.com/video/BV1qU4y1m7cu/?spm_id_from=333.337.search-card.all.click&vd_source=4427e3cd3373414e9f5f95385d2700f1)
 > 
-> 1.1.3 结构的作用
+> 1.1.3 段落（或者句子）的作用
+> 如何考题的各种形式变化
 > 
 >    * [一张图搞定阅读理解结构的作用](https://www.bilibili.com/video/BV1g84y1y75e/?spm_id_from=333.337.search-card.all.click&vd_source=4427e3cd3373414e9f5f95385d2700f1)
 >    * [初二语文·文学作品阅读之段落作用](https://www.bilibili.com/video/BV1LW4y1b7D9/?spm_id_from=333.337.search-card.all.click&vd_source=4427e3cd3373414e9f5f95385d2700f1)
