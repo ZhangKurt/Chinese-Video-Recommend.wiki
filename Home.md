@@ -19,6 +19,7 @@ Welcome to the Chinese-Video-Recommend wiki!
 > 1.1.3 结构的作用
 > 
 >    * [一张图搞定阅读理解结构的作用](https://www.bilibili.com/video/BV1g84y1y75e/?spm_id_from=333.337.search-card.all.click&vd_source=4427e3cd3373414e9f5f95385d2700f1)
+>    * [初二语文·文学作品阅读之段落作用](https://www.bilibili.com/video/BV1LW4y1b7D9/?spm_id_from=333.337.search-card.all.click&vd_source=4427e3cd3373414e9f5f95385d2700f1)
 > > 
 >##  1.2 内容
 > 
