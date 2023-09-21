@@ -35,9 +35,9 @@ Welcome to the Chinese-Video-Recommend wiki!
 > 
 > 1.2.2 概括全文
 > 
->    * [要素串联法](https://www.bilibili.com/video/BV1Zt4y147Pr/?spm_id_from=333.788&vd_source=4427e3cd3373414e9f5f95385d2700f1)
->    * [段意合并法](https://www.bilibili.com/video/BV1zG411H7kL/?spm_id_from=333.788&vd_source=4427e3cd3373414e9f5f95385d2700f1)
->    * [句段摘录法](https://www.bilibili.com/video/BV1jG411H7kc/?spm_id_from=333.788&vd_source=4427e3cd3373414e9f5f95385d2700f1)
+>    * [方法一：要素串联法](https://www.bilibili.com/video/BV1Zt4y147Pr/?spm_id_from=333.788&vd_source=4427e3cd3373414e9f5f95385d2700f1)
+>    * [方法二：段意合并法](https://www.bilibili.com/video/BV1zG411H7kL/?spm_id_from=333.788&vd_source=4427e3cd3373414e9f5f95385d2700f1)
+>    * [方法三：句段摘录法](https://www.bilibili.com/video/BV1jG411H7kc/?spm_id_from=333.788&vd_source=4427e3cd3373414e9f5f95385d2700f1)
 > 
 > ## 1.3 中心思想
 > 
