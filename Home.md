@@ -11,6 +11,7 @@ Welcome to the Chinese-Video-Recommend wiki!
 > 1.1.1 划分文章段落
 > 
 >   *  [小学语文公式阅读法-15层次段落划分-06划分段落](https://www.bilibili.com/video/BV1Rt4y187wA/?spm_id_from=333.788&vd_source=4427e3cd3373414e9f5f95385d2700f1)
+>   * [文章分段分层小技巧，原来如此简单 ](https://www.sohu.com/a/228950528_558703)
 > > 
 > 1.2 内容
 > 
