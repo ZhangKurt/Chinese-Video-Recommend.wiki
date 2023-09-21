@@ -32,8 +32,8 @@ Welcome to the Chinese-Video-Recommend wiki!
 > 1.2.1 概括段意
 > 
 >   * [方法一：缩句法](https://www.bilibili.com/video/BV1aG411s7NM/?spm_id_from=333.788&vd_source=4427e3cd3373414e9f5f95385d2700f1)
->   * [联词概括法](https://www.bilibili.com/video/BV1hr4y1g7V4/?spm_id_from=333.788&vd_source=4427e3cd3373414e9f5f95385d2700f1)
->   * [分层合并法](https://www.bilibili.com/video/BV1XU4y1S7b2/?spm_id_from=333.788&vd_source=4427e3cd3373414e9f5f95385d2700f1)
+>   * [方法二：联词概括法](https://www.bilibili.com/video/BV1hr4y1g7V4/?spm_id_from=333.788&vd_source=4427e3cd3373414e9f5f95385d2700f1)
+>   * [方法三：分层合并法](https://www.bilibili.com/video/BV1XU4y1S7b2/?spm_id_from=333.788&vd_source=4427e3cd3373414e9f5f95385d2700f1)
 > 
 > 1.2.2 概括全文
 > 
