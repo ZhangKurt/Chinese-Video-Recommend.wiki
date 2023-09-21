@@ -29,6 +29,8 @@ Welcome to the Chinese-Video-Recommend wiki!
 > 
 > 1.2.1 归纳段意
 > 
+>   * [小学语文公式阅读法-14概括段意法宝](https://www.bilibili.com/video/BV1kY411N7S5/?spm_id_from=333.788&vd_source=4427e3cd3373414e9f5f95385d2700f1)
+> 
 > 1.2.2 概括全文
 > 
 > ## 1.3 中心思想
