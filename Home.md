@@ -17,11 +17,11 @@ Welcome to the Chinese-Video-Recommend wiki!
 > 
 >    * [小学语文公式阅读法-09段落结构分析](https://www.bilibili.com/video/BV1qU4y1m7cu/?spm_id_from=333.337.search-card.all.click&vd_source=4427e3cd3373414e9f5f95385d2700f1)
 > > 
-> 1.2 内容
+>##  1.2 内容
 > 
-> 1.3 中心思想
+> ## 1.3 中心思想
 > 
-> 1.4 修辞手法
+> ## 1.4 修辞手法
 > 
 ***
 **2. 作文**
