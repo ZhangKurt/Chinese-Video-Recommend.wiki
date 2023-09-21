@@ -27,6 +27,10 @@ Welcome to the Chinese-Video-Recommend wiki!
 > > 
 >##  1.2 内容
 > 
+> 1.2.1 归纳段意
+> 
+> 1.2.2 概括全文
+> 
 > ## 1.3 中心思想
 > 
 > ## 1.4 修辞手法
