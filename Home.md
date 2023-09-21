@@ -50,6 +50,10 @@ Welcome to the Chinese-Video-Recommend wiki!
 > 
 > ## 1.3 中心思想
 > 
+> 1.3.0 概述
+> 
+>    * [归纳文章中心思想](https://www.bilibili.com/video/BV1Zv4y1U7ip/?spm_id_from=333.788&vd_source=4427e3cd3373414e9f5f95385d2700f1)
+> 
 > ## 1.4 修辞手法
 > 
 ***
