@@ -48,6 +48,8 @@ Welcome to the Chinese-Video-Recommend wiki!
 > 
 >    * [如何筛选和捕捉文章重要信息](https://www.bilibili.com/video/BV1FG4y1a7Bo/?spm_id_from=333.788&vd_source=4427e3cd3373414e9f5f95385d2700f1)
 > 
+> 1.2.4 理解句子
+> 
 > ## 1.3 中心思想
 > 
 > 1.3.0 概述
