@@ -5,8 +5,7 @@ Welcome to the Chinese-Video-Recommend wiki!
 >    * [做现代文阅读题，你的流程科学、规范、高效吗？](https://www.bilibili.com/video/BV1R24y1i7Gz/?spm_id_from=333.999.0.0&vd_source=4427e3cd3373414e9f5f95385d2700f1)
 > 
 > ## 1.1 结构
-
->    * [一张图搞定阅读理解结构的作用](https://www.bilibili.com/video/BV1g84y1y75e/?spm_id_from=333.337.search-card.all.click&vd_source=4427e3cd3373414e9f5f95385d2700f1)
+>   如何将文章庖丁解牛，以及段落的作用
 > 
 > 1.1.1 文章如何划分段落
 > 
@@ -19,6 +18,7 @@ Welcome to the Chinese-Video-Recommend wiki!
 > 
 > 1.1.3 结构的作用
 > 
+>    * [一张图搞定阅读理解结构的作用](https://www.bilibili.com/video/BV1g84y1y75e/?spm_id_from=333.337.search-card.all.click&vd_source=4427e3cd3373414e9f5f95385d2700f1)
 > > 
 >##  1.2 内容
 > 
