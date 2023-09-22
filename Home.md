@@ -3,6 +3,7 @@ Welcome to the Chinese-Video-Recommend wiki!
 # **1. 阅读理解**
 > ## 1.0 概述
 >    * [做现代文阅读题，你的流程科学、规范、高效吗？](https://www.bilibili.com/video/BV1R24y1i7Gz/?spm_id_from=333.999.0.0&vd_source=4427e3cd3373414e9f5f95385d2700f1)
+>    * [[推荐]阅读理解之做题方法和流程](https://www.bilibili.com/video/BV1QE411s7E7/?spm_id_from=333.788&vd_source=4427e3cd3373414e9f5f95385d2700f1)
 > 
 > ## 1.1 结构
 >   如何将文章庖丁解牛，以及段落的作用
