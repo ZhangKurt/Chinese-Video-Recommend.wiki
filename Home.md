@@ -47,6 +47,7 @@ Welcome to the Chinese-Video-Recommend wiki!
 > 
 > 进阶
 >   * [小学语文阅读理解：主要内容对策技巧（上）](https://www.bilibili.com/video/BV1hG4y1Q7aw/?spm_id_from=333.999.0.0&vd_source=4427e3cd3373414e9f5f95385d2700f1)
+>   [小学语文阅读理解：主要内容对策技巧（下）](https://www.bilibili.com/video/BV1gM411B7Ej/?spm_id_from=333.999.0.0&vd_source=4427e3cd3373414e9f5f95385d2700f1)
 > 
 > 1.2.2 概括全文
 > 
