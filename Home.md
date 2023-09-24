@@ -77,7 +77,9 @@ Welcome to the Chinese-Video-Recommend wiki!
 
 ***
 # **2. 基础知识**
-
+> ## 2.1 标点符号
+>   * [标点符号](https://www.bilibili.com/video/BV1cu411877N/?spm_id_from=333.999.0.0)
+> 
 ***
 # **3. 作文**
 > ## 3.1 提纲
