@@ -53,6 +53,7 @@ Welcome to the Chinese-Video-Recommend wiki!
 > 
 > 进阶
 >    * [内容概括之文章的两个基本结构](https://www.bilibili.com/video/BV17E411N7HM/?spm_id_from=333.337.search-card.all.click&vd_source=4427e3cd3373414e9f5f95385d2700f1)
+>    * [小学语文阅读理解概括归纳题](https://www.bilibili.com/video/BV1AA411C7xg/?spm_id_from=333.337.search-card.all.click&vd_source=4427e3cd3373414e9f5f95385d2700f1)
 > 
 > 1.2.3 如何筛选和捕捉文章重要信息
 > 
