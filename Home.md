@@ -45,6 +45,7 @@ Welcome to the Chinese-Video-Recommend wiki!
 >   * [方法四：小标题法](https://www.bilibili.com/video/BV1gK411H7fH/?spm_id_from=333.337.search-card.all.click&vd_source=4427e3cd3373414e9f5f95385d2700f1)
 >   * [方法五：摘句法](https://www.bilibili.com/video/BV1UK411A7A2/?spm_id_from=333.337.search-card.all.click&vd_source=4427e3cd3373414e9f5f95385d2700f1)
 > 
+> 进阶
 >   * [小学语文阅读理解：主要内容对策技巧（上）](https://www.bilibili.com/video/BV1hG4y1Q7aw/?spm_id_from=333.999.0.0&vd_source=4427e3cd3373414e9f5f95385d2700f1)
 > 
 > 1.2.2 概括全文
