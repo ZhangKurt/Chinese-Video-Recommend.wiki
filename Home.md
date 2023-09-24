@@ -38,11 +38,14 @@ Welcome to the Chinese-Video-Recommend wiki!
 > 
 > 1.2.1 概括段意
 > 
+> 初级
 >   * [方法一：缩句法](https://www.bilibili.com/video/BV1aG411s7NM/?spm_id_from=333.788&vd_source=4427e3cd3373414e9f5f95385d2700f1)
 >   * [方法二：联词概括法](https://www.bilibili.com/video/BV1hr4y1g7V4/?spm_id_from=333.788&vd_source=4427e3cd3373414e9f5f95385d2700f1)
 >   * [方法三：分层合并法](https://www.bilibili.com/video/BV1XU4y1S7b2/?spm_id_from=333.788&vd_source=4427e3cd3373414e9f5f95385d2700f1)
 >   * [方法四：小标题法](https://www.bilibili.com/video/BV1gK411H7fH/?spm_id_from=333.337.search-card.all.click&vd_source=4427e3cd3373414e9f5f95385d2700f1)
 >   * [方法五：摘句法](https://www.bilibili.com/video/BV1UK411A7A2/?spm_id_from=333.337.search-card.all.click&vd_source=4427e3cd3373414e9f5f95385d2700f1)
+> 
+>   * [小学语文阅读理解：主要内容对策技巧（上）](https://www.bilibili.com/video/BV1hG4y1Q7aw/?spm_id_from=333.999.0.0&vd_source=4427e3cd3373414e9f5f95385d2700f1)
 > 
 > 1.2.2 概括全文
 > 
