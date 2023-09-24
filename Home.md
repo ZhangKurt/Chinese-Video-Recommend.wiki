@@ -74,14 +74,18 @@ Welcome to the Chinese-Video-Recommend wiki!
 > 
 > ## 1.4 修辞手法
 > 
+
 ***
-# **2. 作文**
+# **2. 基础知识**
+> 
+***
+# **3. 作文**
 > ## 2.1 提纲
 >    * [作文：如何列提纲](https://www.bilibili.com/video/BV1Hd4y1875c/?spm_id_from=333.337.search-card.all.click&vd_source=4427e3cd3373414e9f5f95385d2700f1)
 >    * [作文：列提纲写作训练](https://www.bilibili.com/video/BV1eY411o7TW/?spm_id_from=333.788.recommend_more_video.-1&vd_source=4427e3cd3373414e9f5f95385d2700f1)
 
 ***
-# **3. 文言文**
+# **4. 文言文**
 
 ***
 # **4. 文学素养**
