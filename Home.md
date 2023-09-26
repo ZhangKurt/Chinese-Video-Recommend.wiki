@@ -24,7 +24,7 @@ Welcome to the Chinese-Video-Recommend wiki!
 > 
 > 1.1.3 写作顺序
 > 
->    * [句段关系和写作顺序](https://github.com/ZhangKurt/Chinese-Video-Recommend/blob/main/doc/%E6%96%87%E7%AB%A0%E9%80%BB%E8%BE%91-%E5%86%99%E4%BD%9C%E9%A1%BA%E5%BA%8F.pdf)
+>    * [句段关系和写作顺序：理解结构、关系和顺序](https://github.com/ZhangKurt/Chinese-Video-Recommend/blob/main/doc/%E6%96%87%E7%AB%A0%E9%80%BB%E8%BE%91-%E5%86%99%E4%BD%9C%E9%A1%BA%E5%BA%8F.pdf)
 >    * [判断文章的写作顺序](https://www.bilibili.com/video/BV1J3411V7W4/?spm_id_from=333.788&vd_source=4427e3cd3373414e9f5f95385d2700f1)
 > 
 > 1.1.4 段落（或者句子）的作用
