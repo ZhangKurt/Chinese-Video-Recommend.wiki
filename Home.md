@@ -11,7 +11,7 @@ Welcome to the Chinese-Video-Recommend wiki!
 >    * [阅读理解高频考点](https://www.bilibili.com/video/BV1bh4y1f7Y1/?spm_id_from=333.337.search-card.all.click&vd_source=4427e3cd3373414e9f5f95385d2700f1)
 > ## 1.1 结构
 > 
->   如何将文章分解（文章结构、句段关系、写作顺序），从而完成段意和全文的概括，以及分析段落的作用
+>   如何将文章分解（文章结构、句段关系、写作顺序），从而完成段意和全文的概括（见1.2），以及分析段落的作用
 > 
 > 1.1.1 文章如何划分段落
 > 
