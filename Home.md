@@ -22,7 +22,11 @@ Welcome to the Chinese-Video-Recommend wiki!
 > 
 >    * [小学语文公式阅读法-09段落结构分析](https://www.bilibili.com/video/BV1qU4y1m7cu/?spm_id_from=333.337.search-card.all.click&vd_source=4427e3cd3373414e9f5f95385d2700f1)
 > 
-> 1.1.3 段落（或者句子）的作用
+> 1.1.3 写作顺序
+> 
+>    * [文章逻辑-写作顺序](https://github.com/ZhangKurt/Chinese-Video-Recommend/blob/main/doc/%E6%96%87%E7%AB%A0%E9%80%BB%E8%BE%91-%E5%86%99%E4%BD%9C%E9%A1%BA%E5%BA%8F.pdf)
+> 
+> 1.1.4 段落（或者句子）的作用
 > 
 > 如何考题的各种形式变化
 > 
