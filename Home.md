@@ -76,6 +76,7 @@ Welcome to the Chinese-Video-Recommend wiki!
 > 1.3.0 概述
 > 
 >    * [归纳文章中心思想](https://www.bilibili.com/video/BV1Zv4y1U7ip/?spm_id_from=333.788&vd_source=4427e3cd3373414e9f5f95385d2700f1)
+>    * [中心思想的推导思维](https://www.bilibili.com/video/BV1G84y1L74H/?spm_id_from=333.999.0.0&vd_source=4427e3cd3373414e9f5f95385d2700f1)
 >    * [写人写事](https://github.com/ZhangKurt/Chinese-Video-Recommend/blob/main/doc/%E4%B8%AD%E5%BF%83%E6%80%9D%E6%83%B3%EF%BC%9A%E5%86%99%E4%BA%BA%E5%86%99%E4%BA%8B.pdf)
 >    * [写景状物](https://github.com/ZhangKurt/Chinese-Video-Recommend/blob/main/doc/%E4%B8%AD%E5%BF%83%E6%80%9D%E6%83%B3%EF%BC%9A%E5%86%99%E6%99%AF%E7%8A%B6%E7%89%A9.pdf)
 > 
