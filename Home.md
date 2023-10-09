@@ -82,7 +82,8 @@ Welcome to the Chinese-Video-Recommend wiki!
 > 
 > ## 1.4 修辞手法
 > 
-
+> ## 1.5 句子
+>    * [关联词](https://www.bilibili.com/video/BV17q4y1v7vP/?spm_id_from=333.788&vd_source=4427e3cd3373414e9f5f95385d2700f1)
 ***
 # **2. 基础知识**
 > ## 2.1 标点符号
