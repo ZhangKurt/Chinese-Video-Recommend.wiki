@@ -80,9 +80,7 @@ Welcome to the Chinese-Video-Recommend wiki!
 >    * [写人写事](https://github.com/ZhangKurt/Chinese-Video-Recommend/blob/main/doc/%E4%B8%AD%E5%BF%83%E6%80%9D%E6%83%B3%EF%BC%9A%E5%86%99%E4%BA%BA%E5%86%99%E4%BA%8B.pdf)
 >    * [写景状物](https://github.com/ZhangKurt/Chinese-Video-Recommend/blob/main/doc/%E4%B8%AD%E5%BF%83%E6%80%9D%E6%83%B3%EF%BC%9A%E5%86%99%E6%99%AF%E7%8A%B6%E7%89%A9.pdf)
 > 
-> ## 1.4 修辞手法
-> 
-> ## 1.5 句子
+> ## 1.4 句子
 >    * [关联词](https://www.bilibili.com/video/BV17q4y1v7vP/?spm_id_from=333.788&vd_source=4427e3cd3373414e9f5f95385d2700f1)
 >    * [关键句段作用（中心句、过渡句、照应句）](https://www.bilibili.com/video/BV1zY411M71i/?spm_id_from=333.788&vd_source=4427e3cd3373414e9f5f95385d2700f1)
 >    * [精彩句子含义](https://www.bilibili.com/video/BV1uY4y1G7J1/?spm_id_from=333.788)
@@ -90,6 +88,8 @@ Welcome to the Chinese-Video-Recommend wiki!
 # **2. 基础知识**
 > ## 2.1 标点符号
 >   * [标点符号](https://www.bilibili.com/video/BV1cu411877N/?spm_id_from=333.999.0.0)
+> 
+> ## 1.5 修辞手法
 > 
 ***
 # **3. 作文**
